@@ -1,0 +1,77 @@
+{
+  "assets": [
+    {
+      "id": "asset_1785592185733_ztt1mcqnm",
+      "fileName": "Snapchat-166216918.jpg",
+      "originalName": "Snapchat-166216918.jpg",
+      "fileType": "image/jpeg",
+      "fileSize": 1098425,
+      "uploadedAt": "2026-08-01T13:49:45.733Z",
+      "filePath": "/project/public/assets/Snapchat-166216918.jpg"
+    },
+    {
+      "id": "asset_1785592203604_olcd69taf",
+      "fileName": "IMG_20260711_201936_343__1_.jpg",
+      "originalName": "IMG_20260711_201936_343 (1).jpg",
+      "fileType": "image/jpeg",
+      "fileSize": 50153,
+      "uploadedAt": "2026-08-01T13:50:03.604Z",
+      "filePath": "/project/public/assets/IMG_20260711_201936_343__1_.jpg"
+    },
+    {
+      "id": "asset_1785592210792_jczco1ivr",
+      "fileName": "IMG_20251212_213959_210_1_.jpg",
+      "originalName": "IMG_20251212_213959_210(1).jpg",
+      "fileType": "image/jpeg",
+      "fileSize": 294982,
+      "uploadedAt": "2026-08-01T13:50:10.792Z",
+      "filePath": "/project/public/assets/IMG_20251212_213959_210_1_.jpg"
+    },
+    {
+      "id": "asset_1785592219555_qy8flnpfo",
+      "fileName": "IMG_20260124_184409_890.jpg",
+      "originalName": "IMG_20260124_184409_890.jpg",
+      "fileType": "image/jpeg",
+      "fileSize": 47765,
+      "uploadedAt": "2026-08-01T13:50:19.555Z",
+      "filePath": "/project/public/assets/IMG_20260124_184409_890.jpg"
+    },
+    {
+      "id": "asset_1785592228430_kjemn9k18",
+      "fileName": "IMG_20250401_132954_411.jpg",
+      "originalName": "IMG_20250401_132954_411.jpg",
+      "fileType": "image/jpeg",
+      "fileSize": 92442,
+      "uploadedAt": "2026-08-01T13:50:28.430Z",
+      "filePath": "/project/public/assets/IMG_20250401_132954_411.jpg"
+    },
+    {
+      "id": "asset_1785592236845_ojqvcj1v4",
+      "fileName": "IMG_20250329_192737_996.jpg",
+      "originalName": "IMG_20250329_192737_996.jpg",
+      "fileType": "image/jpeg",
+      "fileSize": 67318,
+      "uploadedAt": "2026-08-01T13:50:36.845Z",
+      "filePath": "/project/public/assets/IMG_20250329_192737_996.jpg"
+    },
+    {
+      "id": "asset_1785592246291_lmoibmldi",
+      "fileName": "20250512_133641_1_.jpg",
+      "originalName": "20250512_133641(1).jpg",
+      "fileType": "image/jpeg",
+      "fileSize": 2384218,
+      "uploadedAt": "2026-08-01T13:50:46.291Z",
+      "filePath": "/project/public/assets/20250512_133641_1_.jpg"
+    },
+    {
+      "id": "asset_1785592253230_s2s0agewc",
+      "fileName": "20250203_104227.jpg",
+      "originalName": "20250203_104227.jpg",
+      "fileType": "image/jpeg",
+      "fileSize": 2824594,
+      "uploadedAt": "2026-08-01T13:50:53.230Z",
+      "filePath": "/project/public/assets/20250203_104227.jpg"
+    }
+  ],
+  "lastUpdated": "2026-08-01T13:50:53.230Z"
+}
